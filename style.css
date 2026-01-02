@@ -1,0 +1,86 @@
+
+body, header {
+    margin: 0;
+    padding: 0;
+}
+
+.firstSection{
+    margin-top: -40px;
+}
+
+
+.headerPicture {
+    position: relative;
+    overflow: hidden;
+}
+
+.headerPicture img {
+    width: 100%;
+    display: block;
+}
+
+.head-logo {
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5;
+    width: 150px;
+}
+
+.hero-section h3 {
+    font-size: 2rem;
+}
+
+.hero-section p {
+    font-size: 1rem;
+}
+
+
+.ProfileSection {
+    background-color: #f8f9fa; 
+}
+
+
+.btn.rounded-3 {
+    border-radius: 12px !important;
+}
+
+.device-image{
+    margin-top: 20px;
+    width: 50%;
+}
+
+.footerSection{
+    background-color: #f8f9fac5; 
+}
+
+.footerImage img{
+    width: 80px;
+    height: 100px;
+}
+.LinksSection {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none !important;
+    padding-bottom: 5px;
+    
+}
+.LinksSection a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+
+
+@media (max-width: 576px) {
+    .head-logo {
+        width: 120px;
+        top: 20px;
+    }
+    .hero-section h3 {
+        font-size: 1.5rem;
+    }
+}
